@@ -1,0 +1,6 @@
+/* Gracie Jiu-Jitsu Knoxville: o laranja so aparece no que se toca; o resto e tatame verde e kimono. */
+.hdr:not(.hdr--solid) { mix-blend-mode: normal; color: #fff; text-shadow: 0 1px 14px rgb(16 32 27 / .6); }
+.hero .btn--solid { background: #C85A0B; color: #fff; min-height: 60px; }
+.hero .btn--line { min-height: 60px; }
+.hero-shade { background: linear-gradient(180deg, rgb(16 32 27 / .45) 0%, rgb(16 32 27 / .35) 40%, rgb(16 32 27 / .72) 100%); }
+.hero-title .script, .hero-title [data-style="script"] { margin-top: .35em; display: block; }
